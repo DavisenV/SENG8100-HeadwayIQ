@@ -1,0 +1,12 @@
+[project]
+name = "seng8100-headwayiq"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "gtfs-realtime-bindings>=1.0",
+    "matplotlib>=3.7",
+    "notebook>=7.0",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "requests>=2.28",
+]

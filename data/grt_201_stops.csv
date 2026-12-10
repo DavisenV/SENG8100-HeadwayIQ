@@ -1,0 +1,71 @@
+direction_id,stop_id,stop_sequence,stop_name,stop_lat,stop_lon
+0,1732,1,Conestoga College Doon Campus - Door 3,43.390298,-80.403515
+0,1728,2,Conestoga College Blvd. / Homer Watson,43.387961,-80.411678
+0,2053,3,Homer Watson / Pioneer,43.395250,-80.431619
+0,1756,4,Manitou / Homer Watson,43.399647,-80.447027
+0,1758,5,Manitou / Sasaga,43.406957,-80.448542
+0,2055,6,Manitou / Bleams,43.412149,-80.449223
+0,2054,7,Courtland / Manitou,43.419330,-80.454200
+0,2351,8,Block Line Station,43.422103,-80.462743
+0,1033,9,Block Line / Hanover,43.419032,-80.466603
+0,2086,10,Block Line / Kingswood,43.417804,-80.473670
+0,2885,11,Block Line / Strasburg,43.415741,-80.480343
+0,2888,12,Block Line / Laurentian,43.412775,-80.491498
+0,3189,13,Block Line / Westmount,43.411524,-80.498969
+0,3895,14,Fischer-Hallman / Westmount,43.406726,-80.500095
+0,3893,15,Fischer-Hallman / Activa,43.414230,-80.508537
+0,2969,16,Fischer-Hallman / Ottawa,43.416578,-80.510884
+0,2971,17,Fischer-Hallman / Mcgarry,43.423428,-80.518821
+0,2986,18,Fischer-Hallman / Queens,43.428594,-80.523341
+0,3891,19,Fischer-Hallman / Highland,43.431596,-80.525379
+0,3143,20,Fischer-Hallman / Victoria,43.436852,-80.529206
+0,3144,21,Fischer-Hallman / Stoke,43.439471,-80.535438
+0,3146,22,Fischer-Hallman / University Ave.,43.444410,-80.545695
+0,1992,23,Fischer-Hallman / Thorndale,43.448686,-80.550038
+0,1972,24,Fischer-Hallman / Erb,43.452915,-80.553690
+0,3465,25,Fischer-Hallman / Keats Way,43.458379,-80.557827
+0,3890,26,Fischer-Hallman / Columbia,43.467377,-80.565649
+0,1117,27,Columbia / U.W. - Columbia Lake Village,43.469100,-80.561792
+0,3899,28,Columbia / University Of Waterloo,43.474470,-80.546595
+0,1223,29,University Of Waterloo Station,43.474032,-80.540437
+0,3887,30,Phillip / Columbia,43.476417,-80.539403
+0,2524,31,Columbia / Hazel,43.480036,-80.531134
+0,4073,32,King / Columbia,43.482457,-80.526109
+0,1916,33,King / Weber,43.484997,-80.526680
+0,1918,34,King / Manulife,43.491215,-80.528029
+0,1127,35,Conestoga Station,43.498045,-80.529003
+1,1127,1,Conestoga Station,43.498045,-80.529003
+1,2505,2,King / Manulife,43.491228,-80.528338
+1,2508,3,King / Weber,43.485541,-80.527092
+1,4072,4,Columbia / King,43.481701,-80.527078
+1,2512,5,Columbia / Hazel,43.480083,-80.531530
+1,3889,6,Phillip / Columbia,43.476506,-80.539754
+1,1260,7,University Of Waterloo Station,43.474043,-80.541208
+1,2531,8,Columbia / University Of Waterloo,43.474521,-80.547292
+1,1099,9,Columbia / U.W. - Columbia Lake Village,43.469601,-80.561087
+1,3445,10,Fischer-Hallman / Columbia,43.467198,-80.565960
+1,3162,11,Fischer-Hallman / Keats Way,43.457641,-80.557644
+1,3590,12,Fischer-Hallman / Erb,43.452708,-80.553815
+1,3165,13,Fischer-Hallman / Thorndale,43.448570,-80.550311
+1,3167,14,Fischer-Hallman / University Ave.,43.443533,-80.544700
+1,3169,15,Fischer-Hallman / Stoke,43.439255,-80.535588
+1,3170,16,Fischer-Hallman / Victoria,43.436058,-80.528866
+1,3892,17,Fischer-Hallman / Highland,43.431317,-80.525443
+1,2981,18,Fischer-Hallman / Queens,43.428220,-80.523417
+1,2983,19,Fischer-Hallman / Mcgarry,43.423565,-80.519302
+1,2985,20,Fischer-Hallman / Ottawa,43.416381,-80.511009
+1,3894,21,Fischer-Hallman / Activa,43.413287,-80.507999
+1,2065,22,Westmount / Fischer-Hallman,43.406479,-80.498965
+1,3004,23,Block Line / Westmount,43.411268,-80.499081
+1,2881,24,Block Line / Laurentian,43.412499,-80.492179
+1,1973,25,Block Line / Strasburg,43.415990,-80.479421
+1,1028,26,Block Line / Kingswood,43.417690,-80.473350
+1,2024,27,Block Line / Fallowfield,43.418737,-80.466872
+1,1458,28,Block Line Station,43.422107,-80.462314
+1,1857,29,Manitou / Courtland,43.418279,-80.453084
+1,1860,30,Manitou / Bleams,43.413074,-80.449514
+1,1703,31,Manitou / Wabanaki,43.407490,-80.448853
+1,1859,32,Homer Watson / Doon Village,43.399226,-80.445362
+1,2052,33,Homer Watson / Pioneer,43.394917,-80.431568
+1,3641,34,Conestoga College Blvd. / Homer Watson,43.387941,-80.411329
+1,1732,35,Conestoga College Doon Campus - Door 3,43.390298,-80.403515
