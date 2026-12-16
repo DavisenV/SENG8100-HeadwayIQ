@@ -11,7 +11,7 @@ This notebook delivers two stories from our Sprint 1 board:
 | **US-101** See my corridor live at a glance | A corridor table and a strip chart: every bus in stop order with route, vehicle, delay and gap to the bus ahead. A bus silent for more than 60 seconds is greyed out with its "last seen" time. |
 | **US-102** Focus on a bus pair | Pick a bus: it is highlighted with the buses ahead of and behind it, and a side panel shows their speed, delay and gap. |
 
-It also includes the enabler **EN-01** (snapping raw GPS positions onto the route), a time–distance chart showing how the gaps between buses changed, and a cell that checks each acceptance criterion and prints PASS or FAIL.
+It also delivers the enabler **EN-01** (reading the live feed, snapping raw GPS positions onto the route, and seeing each update within 15 seconds), a time–distance chart showing how the gaps between buses changed, and a cell that checks all seven acceptance criteria and prints PASS or FAIL.
 
 ## How to run it
 
@@ -48,6 +48,7 @@ All data is real and comes from **Grand River Transit (Region of Waterloo)**:
 | File | Contents |
 |---|---|
 | `data/grt_vehicle_positions_2026-12-10.csv` | Our recording of the live GRT bus position feed (all routes), saved every 30 seconds on Thursday, December 10, 2026 |
+| `data/grt_feed_latency_test_2026-12-15.csv` | Our EN-01 test: the live feed checked every 15 seconds for 20 minutes on December 15, 2026, with when each update was published and when we received it |
 | `data/grt_201_stops.csv` | Route 201 stops in order, for each direction |
 | `data/grt_201_shapes.csv` | Route 201's path as latitude / longitude points |
 | `data/grt_201_stop_times.csv` | Route 201's scheduled times at every stop on December 10, 2026 |
@@ -55,6 +56,7 @@ All data is real and comes from **Grand River Transit (Region of Waterloo)**:
 
 Notes on the feed:
 - The current bus feed is `.../api/vehiclepositions/1` (ION light rail is `/2`). The address without a number returned old data from February 2026 when we tested it.
+- GRT publishes a new feed every 30 seconds. Checking it every 15 seconds, we saw each update within 9 seconds of it being published, which meets our 15-second target (EN-01).
 - GRT publishes bus position, trip and stop progress, but not bus speed or how full a bus is. The notebook works out speed from two consecutive positions and shows load as "not published".
 
 ## Files
